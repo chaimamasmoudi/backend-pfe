@@ -1,0 +1,10 @@
+package com.backoffice.atelier.repositories;
+
+import com.backoffice.atelier.entities.RolePermission;
+import com.backoffice.atelier.entities.RolePermissionId;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface RolePermissionRepository extends JpaRepository<RolePermission, RolePermissionId> {
+}
